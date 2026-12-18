@@ -34,3 +34,5 @@ mongoose
   .catch((error) => {
     console.error("MongoDB connection failed:", error.message);
   });
+const cors = require("cors");
+app.use(cors());

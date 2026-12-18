@@ -24,8 +24,10 @@ const services = [
   },
 ]
 
+const API_BASE_URL = import.meta.env.VITE_API_URL || ''
+
 async function requestApi(path, options = {}) {
-  const response = await fetch(path, {
+  const response = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
     headers: {
       ...(options.body ? { 'Content-Type': 'application/json' } : {}),
