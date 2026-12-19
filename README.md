@@ -175,17 +175,45 @@ The following workflows were tested on the deployed application:
 - Complete token functionality.
 - Skip token functionality.
 
-## Code0 / AI-Assisted Development
+## My Experience with Code0
 
-The Code0 VS Code extension was part of the development assessment workflow.
+During the development of QueueLess, I used the Code0 VS Code extension as a coding assistant. Since this project involved both frontend and backend development, I used it at different stages to understand code, solve errors and improve the application.
 
-**Document 3–5 actual development activities below. Describe what you asked Code0 to help with, what you independently checked, and the outcome. Do not include activities that did not happen.**
+Here are some ways I used Code0 during the project:
 
-| Development activity | How Code0 helped | Independent verification and outcome |
-|---|---|---|
-| Activity 1 | Add your actual activity | Add what you checked |
-| Activity 2 | Add your actual activity | Add what you checked |
-| Activity 3 | Add your actual activity | Add what you checked |
+### 1. Building React Components
+I used Code0 to help me create and improve React components for the customer portal and staff dashboard. It helped me understand how different components work and how to organise the frontend code.
+
+### 2. Working with Backend APIs
+While developing the backend, I used Code0 for help with Express.js routes and API logic. I reviewed the suggestions and tested the APIs to make sure they worked as expected.
+
+### 3. Fixing MongoDB Connection Issues
+During database setup, I faced some connection-related issues. I used Code0 to understand the errors and explore possible solutions. I then checked the MongoDB connection and tested the API responses myself.
+
+### 4. Improving CSS and Responsive Design
+I used Code0 to get suggestions for styling and responsive layouts. This helped me improve the appearance of QueueLess and make the interface easier to use on different screen sizes.
+
+### 5. Debugging and Understanding Errors
+Whenever I faced coding errors, I used Code0 to understand what was causing them and how they could be fixed. I checked the suggested changes instead of applying them without understanding.
+
+### How I Tested My Work
+
+After making changes, I tested the application myself to check whether everything was working correctly.
+
+I tested:
+- Organisation and service loading.
+- Customer token generation.
+- Token tracking and queue position.
+- Staff dashboard and waiting list.
+- Calling the next customer.
+- Completing and skipping tokens.
+- Frontend and backend communication.
+
+I also tested the main workflows on the deployed website.
+
+### What I Learned
+
+Working with Code0 helped me understand the development process better. I learned how to approach errors, work with APIs, connect a database and improve my frontend code. It also taught me that AI suggestions should always be reviewed and tested before using them in a project.
 
 ## Future Improvements
 
@@ -197,3 +225,4 @@ The Code0 VS Code extension was part of the development assessment workflow.
 ## Author
 
 Developed as a MERN-stack internship assessment project.
+
